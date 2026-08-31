@@ -72,3 +72,6 @@ velosentinel/
 |-- app/dashboard.py                  # Streamlit demo UI
 `-- docs/architecture.md              # design doc for the panel review
 ```
+<img width="1919" height="876" alt="Screenshot 2026-08-31 214114" src="https://github.com/user-attachments/assets/74bf60e8-543e-4395-9af1-edefb9cdabf0" />
+<img width="1884" height="872" alt="Screenshot 2026-08-31 214150" src="https://github.com/user-attachments/assets/2f0ae9a2-e2fb-46bc-bef7-d5ca03b90f3b" />
+
